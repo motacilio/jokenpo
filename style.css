@@ -13,12 +13,10 @@ body {
 }
 
 #titulo {
-    background-color: coral;
+    background-color: purple;
     font-size: 10rem;
     text-align: center;
-    padding: 2rem;
-    width: auto;
-    border-bottom: 0.5rem solid black;
+    padding: 2rem;    
 }
     
 
@@ -26,7 +24,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: black;
+    background-color: #1C093D;
     font-size: 2rem;
     margin: 2rem auto;
     width: 20rem;
@@ -73,10 +71,20 @@ img {
     inline-size: fill;
 }
 
-.opcao_jogo{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-        
+.opcoes {
+    text-align: center;
 }
 
+.opcao_jogo {
+    padding: 0.5rem;
+    margin: 2rem auto;
+    display: inline-block;
+}
+
+
+.escolha_texto {
+    margin: 2rem;
+    font-size: 4rem;
+    display: block;
+    text-align: center;
+}

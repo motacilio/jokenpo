@@ -5,11 +5,12 @@
 <head>
     <meta charset="utf-8">
     <title>Jokenpo Jogo</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"> 
+    
 </head>
 
 <body>
-
+   
     <header id="titulo">JOKENPO</header>
 
     <div id="painel">
@@ -21,23 +22,27 @@
 
     <div id="msg_jogo">Pedra ganha de tesoura</div>
 
-    <div class="opcao_jogo" id="papel">
-        <button type="button">
-            <img src="papel.jpg" alt="papel">
-        </button>
+    <div class="opcoes">
+        <div class="opcao_jogo" id="papel">
+            <button type="button">
+                <img src="papel.jpg" alt="papel">
+            </button>
+        </div>
+        <div class="opcao_jogo" id="pedra">
+            <button type="button">
+                <img src="pedra.jpg" alt="pedra">
+            </button>
+        </div>
+        <div class="opcao_jogo" id="tesoura">
+            <button type="button">
+                <img src="tesora.png" alt="tesoura">
+            </button>
+        </div>
     </div>
-    <div class="opcao_jogo" id="pedra">
-        <button type="button">
-            <img src="pedra.jpg" alt="pedra">
-        </button>
-    </div>
-    <div class="opcao_jogo" id="tesoura">
-        <button type="button">
-            <img src="tesora.png" alt="tesoura">
-        </button>
-    </div>
+
+    <span class="escolha_texto">Escolha sua jogada</span>
 
 </body>
-
+<script src="app.js"></script>
 
 </html>
